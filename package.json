@@ -1,0 +1,19 @@
+{
+  "name": "purescript-ink",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "spago build",
+    "start": "npm run build && node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/react": "^19.2.7",
+    "ink": "^6.5.1",
+    "react": "^19.2.0"
+  }
+}
